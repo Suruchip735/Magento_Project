@@ -66,14 +66,9 @@ describe('template spec', () => {
 
     // Select sizes 
     cy.get('.size > .swatch-attribute-options').first().dblclick({force:true})
-    // Click to 'Add Cart'
-    //cy.get('#product-addtocart-button').click()
 
-    // Select sizes, color, static number = 7
     
-
-
-
+    // Click to 'Add Cart'
     // Go for payment option 
 
 
